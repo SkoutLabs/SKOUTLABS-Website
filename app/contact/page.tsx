@@ -1,7 +1,6 @@
 import { ArrowUpRight, Mail, MapPin } from "lucide-react";
 import { pageMetadata, site } from "@/lib/site";
 import { Container } from "@/components/layout/Container";
-import { Button } from "@/components/ui/Button";
 export const metadata = pageMetadata(
   "Contact Skout Labs",
   "Get in touch with Skout Labs about our company or applications.",
@@ -20,16 +19,31 @@ export default function Contact() {
         <div className="contact-grid">
           <div className="contact-card">
             <Mail size={32} strokeWidth={1.3} aria-hidden="true" />
-            <h2>Let’s talk.</h2>
-            <p>Questions, ideas or a simple hello — our inbox is open.</p>
-            <a className="email-address" href={`mailto:${site.email}`}>
-              {site.email}
-              <ArrowUpRight size={22} aria-hidden="true" />
-            </a>
-            <Button href={`mailto:${site.email}`}>Email Skout Labs</Button>
-            <p className="small-copy">
-              Opens your preferred email application.
-            </p>
+            <h2>Choose the right inbox.</h2>
+            <p>We’ll make sure your message gets to the right place.</p>
+            <div className="contact-email-list">
+              <div>
+                <span>Company enquiries</span>
+                <a href={`mailto:${site.emails.hello}`}>
+                  {site.emails.hello}
+                  <ArrowUpRight size={18} aria-hidden="true" />
+                </a>
+              </div>
+              <div>
+                <span>Website and product information</span>
+                <a href={`mailto:${site.emails.info}`}>
+                  {site.emails.info}
+                  <ArrowUpRight size={18} aria-hidden="true" />
+                </a>
+              </div>
+              <div>
+                <span>Product support</span>
+                <a href={`mailto:${site.emails.support}`}>
+                  {site.emails.support}
+                  <ArrowUpRight size={18} aria-hidden="true" />
+                </a>
+              </div>
+            </div>
           </div>
           <aside className="contact-aside">
             <MapPin size={27} strokeWidth={1.4} aria-hidden="true" />

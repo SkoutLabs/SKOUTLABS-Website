@@ -35,7 +35,7 @@ export function Footer() {
           </div>
           <div>
             <p className="eyebrow">Say hello</p>
-            <a href={`mailto:${site.email}`}>{site.email}</a>
+            <a href={`mailto:${site.emails.hello}`}>{site.emails.hello}</a>
             <p>Based in South Africa.</p>
           </div>
         </div>

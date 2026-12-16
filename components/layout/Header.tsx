@@ -19,7 +19,7 @@ export function Header({ logo }: { logo: React.ReactNode }) {
   }, [pathname]);
 
   useEffect(() => {
-    const desktop = window.matchMedia("(min-width: 761px)");
+    const desktop = window.matchMedia("(min-width: 1051px)");
     const closeMenu = () => setOpen(false);
     const outside = (event: PointerEvent) => {
       if (!header.current?.contains(event.target as Node)) closeMenu();

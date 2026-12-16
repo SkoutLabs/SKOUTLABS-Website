@@ -76,7 +76,7 @@ export function StatusScreen({
             {variant === "maintenance" ? (
               <a
                 className="button button-secondary"
-                href={`mailto:${site.email}`}
+                href={`mailto:${site.emails.hello}`}
               >
                 Get in Touch <ArrowUpRight size={17} aria-hidden="true" />
               </a>
@@ -91,7 +91,7 @@ export function StatusScreen({
             )}
           </div>
           <p className="status-help">
-            Need a hand? <a href={`mailto:${site.email}`}>Email Skout Labs</a>
+            Need a hand? <a href={`mailto:${site.emails.support}`}>Email product support</a>
           </p>
         </div>
       </div>

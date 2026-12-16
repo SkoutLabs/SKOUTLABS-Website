@@ -43,8 +43,8 @@ export default function Privacy() {
         </p>
         <p>
           Fonts are hosted with the website. We do not currently embed analytics
-          or advertising services. Email sent to our Gmail address is handled
-          through Google’s email service and your chosen email provider.
+          or advertising services. Emails sent to our contact addresses are
+          handled by our email provider and your chosen email provider.
         </p>
         <h2>Links to Other Websites</h2>
         <p>
@@ -56,7 +56,7 @@ export default function Privacy() {
         <p>
           For privacy questions or requests concerning information you have
           shared with us, email{" "}
-          <a href={`mailto:${site.email}`}>{site.email}</a>.
+          <a href={`mailto:${site.emails.info}`}>{site.emails.info}</a>.
         </p>
         <h2>Changes to this Policy</h2>
         <p>

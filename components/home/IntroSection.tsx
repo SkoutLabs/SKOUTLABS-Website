@@ -9,7 +9,7 @@ export function IntroSection() {
           <h2>
             Software for
             <br />
-            everyday adventures.
+            everyday Adventures.
           </h2>
         </div>
         <div className="intro-copy">
@@ -19,7 +19,7 @@ export function IntroSection() {
           </p>
           <p>
             From managing your budget and recipes to planning your next journey,
-            the Skout family of applications is designed to make organizing life
+            the Skout family of applications are designed to make organizing life
             simpler and more enjoyable.
           </p>
         </div>

@@ -1,7 +1,11 @@
 import type { Metadata } from "next";
 export const site = {
   name: "SKOUT LABS",
-  email: "skoutlabs.dev@gmail.com",
+  emails: {
+    hello: "hello@skoutlabstech.com",
+    info: "info@skoutlabstech.com",
+    support: "support@skoutlabstech.com",
+  },
   description:
     "Skout Labs is an independent software studio creating thoughtful everyday applications and games, including Budget, Recipe, Travel and Expedition Skout.",
   url: process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/$/, "") || undefined,
