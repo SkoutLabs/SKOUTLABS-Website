@@ -8,7 +8,7 @@
 .text-link svg,
 .primary-nav a svg,
 .hero-foot a svg,
-.footer-sendoff > a span {
+.footer-sendoff > a svg {
   transition: translate 240ms cubic-bezier(0.2, 0.7, 0.3, 1);
 }
 .button:active {
@@ -42,7 +42,7 @@
   .hero-foot a:hover svg {
     translate: 0 4px;
   }
-  .footer-sendoff > a:hover span {
+  .footer-sendoff > a:hover svg {
     translate: 5px -5px;
   }
   // Individual translate avoids fighting GSAP's entrance transforms.

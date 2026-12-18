@@ -108,7 +108,7 @@ export default function About() {
             <p className="eyebrow">A NAME WITH DIRECTION</p>
             <h2>The Skout Idea</h2>
             <p className="lede">
-              A scout explores, discovers and helps others find their way.
+              A skout explores, discovers and helps others find their way.
             </p>
             <p>
               The Skout name represents the same principle across our software:

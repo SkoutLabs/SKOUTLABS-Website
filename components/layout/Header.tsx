@@ -2,7 +2,7 @@
 import Link from "next/link";
 import { usePathname } from "next/navigation";
 import { useEffect, useRef, useState } from "react";
-import { Menu, X, ArrowUpRight } from "lucide-react";
+import { Menu, X } from "lucide-react";
 import { navigation } from "@/lib/site";
 /** Shared navigation styles in styles/layout/_header.scss use .is-open and aria-current for menu states. */
 export function Header({ logo }: { logo: React.ReactNode }) {
@@ -83,9 +83,6 @@ export function Header({ logo }: { logo: React.ReactNode }) {
               onNavigate={() => handleNavigation(item.href)}
             >
               {item.label}
-              {item.label === "Contact" && (
-                <ArrowUpRight size={15} aria-hidden="true" />
-              )}
             </Link>
           ))}
         </nav>

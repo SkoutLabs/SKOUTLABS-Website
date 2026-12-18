@@ -1,4 +1,5 @@
 import Link from "next/link";
+import { ArrowUpRight } from "lucide-react";
 import { navigation, site } from "@/lib/site";
 import { BrandLogo } from "@/components/ui/BrandLogo";
 import { Container } from "./Container";
@@ -10,7 +11,7 @@ export function Footer() {
         <div className="footer-sendoff">
           <span className="eyebrow">UNTIL THE NEXT ADVENTURE</span>
           <Link href="/apps">
-            Keep exploring. <span aria-hidden="true">↗</span>
+            Keep exploring. <ArrowUpRight aria-hidden="true" />
           </Link>
         </div>
         <div className="footer-main">
@@ -34,16 +35,15 @@ export function Footer() {
             </nav>
           </div>
           <div>
-            <p className="eyebrow">Say hello</p>
             <a href={`mailto:${site.emails.hello}`}>{site.emails.hello}</a>
-            <p>Based in South Africa.</p>
           </div>
         </div>
         <div className="footer-bottom">
           <span>
-            © {new Date().getFullYear()} SKOUT LABS. All rights reserved.
+            © 2027 SKOUT LABS. All rights reserved.
           </span>
           <span>Thoughtful software. Everyday possibilities.</span>
+          <p>Based in South Africa.</p>
         </div>
       </Container>
     </footer>

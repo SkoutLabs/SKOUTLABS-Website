@@ -5,6 +5,7 @@ import { Container } from "@/components/layout/Container";
 import { GamesSection } from "@/components/games/GamesSection";
 import { games } from "@/lib/games";
 import Link from "next/link";
+import { ArrowDownRight, ArrowUpRight } from "lucide-react";
 export const metadata = pageMetadata(
   "The Skout Collection",
   "Explore the everyday Skout apps and Expedition Skout, a game in development at Skout Labs.",
@@ -29,7 +30,7 @@ export default function Apps() {
             {[...apps, ...games].map((app) => (
               <Link key={app.id} href={`#${app.id}`}>
                 {app.name}
-                <span aria-hidden="true">↘</span>
+                <ArrowDownRight aria-hidden="true" />
               </Link>
             ))}
           </nav>
@@ -56,7 +57,7 @@ export default function Apps() {
                       ? "A little more ease in your daily routine."
                       : "Good company, wherever you’re headed."}
                   </p>
-                  <span aria-hidden="true">↗</span>
+                  <ArrowUpRight aria-hidden="true" />
                 </a>
               );
             })}
@@ -66,7 +67,7 @@ export default function Apps() {
               </span>
               <h2>Games</h2>
               <p>A different kind of everyday adventure.</p>
-              <span aria-hidden="true">↗</span>
+              <ArrowUpRight aria-hidden="true" />
             </a>
           </div>
         </Container>
